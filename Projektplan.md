@@ -164,7 +164,7 @@ Die Dauer dieser Pakete würde variieren, wobei die technische Entwicklung und d
 - MILESTONE-MEETING: Projektabschluss 
 ### **Ende: September 2026**
 
-
+## Ablaufplan - Tabelle
 | Name | Start Date | End Date | Duration |
 |-- | -- | -- | -- |
 | Projektvorbereitung | Okt 01, 2024 | Okt 11, 2024 | 9 days |
