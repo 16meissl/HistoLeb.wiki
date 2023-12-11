@@ -77,9 +77,9 @@ Kontakte und externe AkteurInnen für das Projekt "Historismus (er-)leben: becom
    - Kunsthistorisches Museum Wien
    - Wien Museum
    - Wiener Stadt- und Landesbibliothek
-   - Bundesdenkmalamt Österreich
-   - Österreichisches Staatsarchiv
-   - Österreichische Akademie der Wissenschaften
+   - [Bundesdenkmalamt Österreich](https://www.bda.gv.at)
+   - [Österreichisches Staatsarchiv](https://www.oesta.gv.at)
+   - [Österreichische Akademie der Wissenschaften](https://www.oeaw.ac.at)
 
 
 ## g) Wissenschaftlicher Mehrwert & Zielgruppen
