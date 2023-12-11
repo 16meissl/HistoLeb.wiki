@@ -115,8 +115,6 @@ Die Umsetzung des Projekts Historismus (er-)leben lässt sich in sechs Arbeitssc
 
 
 # 3. Ablaufplan
-Einschätzung der Dauer generiert mittels Chat-GPT 4.0 am 11.12.2023: [Link zur Konversation](https://chat.openai.com/share/fe09c0a6-3544-435a-be4b-c1ba42197893)
-
 Visualisierung des Ablaufplans siehe [histoleb_ablauf.png](histoleb_ablauf.png)
 ### **Start: Oktober 2024**
 
