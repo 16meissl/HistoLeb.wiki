@@ -209,29 +209,27 @@ Wien 1992.
 9.	Otto Schwarz: Hinter den Fassaden der Ringstraße. Geschichte, Menschen, Geheimnisse. Wien 2007.
 10.	Daphne M. Gerzabe: Die Wiener Ringstraße - Skizze einer bauintensiven Zeit. In: Österreichische Ingenieur- und Architekten-Zeitschrift 157, Heft 7, 2012, S.167-176.
 
-## b) Abkürzungen
-- HistoLeb …
-- DH …
-- OAIS …
-- GIS …
-- XML …
+## b) Glossar
+| Begriff                      | Beschreibung |
+|------------------------------|--------------|
+| Archivalie                   | Ein Dokument oder Aufzeichnung, das/die in einem Archiv aufbewahrt wird, oft von historischem oder kulturellem Wert. |
+| DH (Digital Humanities)      | Ein interdisziplinäres Forschungsfeld, das digitale Technologien nutzt, um Fragen in den Geisteswissenschaften zu untersuchen und zu beantworten. |
+| Digitale Transformation      | Der Prozess der Nutzung digitaler Technologien, um neue oder bestehende Geschäftsprozesse und Unternehmenskulturen zu verändern und zu verbessern, oft mit dem Ziel, mehr Effizienz, Wert oder Innovation zu schaffen. |
+| HistoLeb                     | Ein spezifischer Begriff oder Projektname, der ohne zusätzlichen Kontext schwer zu definieren ist. |
+| KI (Künstliche Intelligenz)  | Der Bereich der Informatik, der sich mit der Schaffung von Maschinen oder Software befasst, die Aufgaben ausführen können, die menschliche Intelligenz erfordern, wie Lernen, Problemlösung und Entscheidungsfindung. |
+| MODS (Metadata Object Description Schema) | Ein bibliografisches Metadatenformat, das von der Library of Congress für die Katalogisierung entwickelt wurde und eine Alternative zu Formaten wie MARC bietet. |
+| OAIS (Open Archival Information System) | Ein Modell für die langfristige Erhaltung von digitalen Informationen und Archiven, bietet Richtlinien für die Archivierung und das Management digitaler Ressourcen. |
+| OCR (Optical Character Recognition) | Die elektronische oder mechanische Umwandlung von Bildern von handgeschriebenen, maschinengeschriebenen oder gedruckten Texten in maschinell kodierte Texte. |
+| Ontologie                    | In der Informatik und Informationstechnologie ein formales Modell, das Konzepte, ihre Eigenschaften und die Beziehungen zwischen ihnen in einem bestimmten Bereich darstellt. |
+| Open Access (OA)             | Ein Prinzip, das darauf abzielt, wissenschaftliche Informationen frei und online für alle ohne finanzielle, rechtliche oder technische Barrieren zugänglich zu machen. |
+| PHAIDRA                      | Ein digitales Archivsystem für die langfristige Speicherung und Verwaltung digitaler Ressourcen, das an Universitäten und Forschungseinrichtungen verwendet wird. |
+| RDF (Resource Description Framework) | Ein Standard für den Austausch von Informationen im Web, ermöglicht Aussagen über Ressourcen in Form von Subjekt-Prädikat-Objekt-Ausdrücken. |
+| TEI (Text Encoding Initiative) | Ein Konsortium, das Richtlinien für die Kodierung von Texten in digitaler Form entwickelt, insbesondere im Bereich der Geisteswissenschaften. |
+| Triple-Store                 | Eine Art Datenbank für die Speicherung und Abfrage von Daten in Form von Tripeln (Subjekt, Prädikat, Objekt), oft im Kontext von semantischen Technologien. |
+| UI (User Interface)          | Die Schnittstelle, über die ein Benutzer mit einem Computer, einer Website, einer Anwendung usw. interagiert, bezieht sich auf die grafische, textliche und akustische Gestaltung. |
+| Wiener Ringstraße            | Ein berühmter Boulevard in Wien, bekannt für seine prächtigen Gebäude, darunter Museen, Theater und historische Monumente. |
+| XML (Extensible Markup Language) | Eine Markup-Sprache, die verwendet wird, um Daten in einer strukturierten Formatierung zu kodieren, die sowohl von Menschen als auch von Maschinen lesbar ist. |
 
-## c) Glossar
-- Historismus
-- Wiener Ringstraße
-- Digitale Transformation
-- Open Access
-- Triple-Store
-- XML
-- RDF
-- MODS
-- PHAIDRA 
-- KI
-- TEI
-- Archivalie
-- Ontologie 
-- OCR
-- UI
 
 
 
