@@ -1,5 +1,5 @@
 # 1. Projektbeschreibung
-[Projektplan] (https://docs.google.com/document/d/1ZeLsdyzda6r6XvV-mMOTS9CA7DIXTGIBTBWyL79PvyQ/edit)
+[Projektplan](https://docs.google.com/document/d/1ZeLsdyzda6r6XvV-mMOTS9CA7DIXTGIBTBWyL79PvyQ/edit)
 
 ## a) Projektdefinition
 Das Projekt "Historismus (er-)leben: becoming/creating/designing a metropolis" strebt an, die bauliche Entwicklung der Wiener Ringstraße durch moderne digitale Technologien und 3D-Visualisierungen darzustellen. Es setzt auf kunsthistorische Forschungen auf und fokussiert sich auf Aspekte wie Baufortschritt, Planumsetzung und Veränderungen des Stadtbildes. Ziel ist es, sowohl Experten als auch der Öffentlichkeit ein intuitives Verständnis der architektonischen Entwicklung zu vermitteln. Das Projekt umfasst die Digitalisierung von Archivmaterialien, die Erstellung einer umfassenden Datenbank und die Entwicklung eines 3D-Modells der Ringstraße, realisiert durch ein interdisziplinäres Team.
