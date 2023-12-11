@@ -73,9 +73,9 @@ Kontakte und externe AkteurInnen für das Projekt "Historismus (er-)leben: becom
    - Geisteswissenschaftliche Universität Hamburg
 
 ### Kulturelle und historische Institutionen: 
-   - Wiener Ringstraßen-Archiv
-   - Kunsthistorisches Museum Wien
-   - Wien Museum
+   - [Wiener Ringstraßen-Archiv](https://bibliothek.univie.ac.at/sammlungen/wiener_ringstrassenarchiv.html)
+   - [Kunsthistorisches Museum Wien](https://www.khm.at)
+   - [Wien Museum](https://www.wienmuseum.at)
    - Wiener Stadt- und Landesbibliothek
    - [Bundesdenkmalamt Österreich](https://www.bda.gv.at)
    - [Österreichisches Staatsarchiv](https://www.oesta.gv.at)
