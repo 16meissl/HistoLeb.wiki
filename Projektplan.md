@@ -165,31 +165,32 @@ Die Dauer dieser Pakete würde variieren, wobei die technische Entwicklung und d
 ### **Ende: September 2026**
 
 
-**Name | Start Date | End Date | Duration**
-- Projektvorbereitung | Okt 01, 2024 | Okt 11, 2024 | 9 days
-- **Phase 1:** Analyse und Sichtung des Archivs | Okt 14, 2024 | Feb 25, 2025 | 97 days
-- Inventarisierung der Dokumente (WP1.1) | Okt 14, 2024 | Dez 05, 2024 | 39 days
-- Bewertung der Datenformate (WP1.2) | Dez 05, 2024 | Dez 30, 2024 | 18 days
-- Qualitative Inhaltsanalyse (WP1.3) | Dez 31, 2024 | Feb 25, 2025 | 41 days
-- Milestone Meeting 1 | Feb 26, 2025 | Feb 26, 2025 | 0 days
-- **Phase 2:** Ordnung und Organisation der Archivalien | Feb 27, 2025 | Jun 30, 2025 | 88 days
-- Entwicklung eines projektspezifischen Schemas (WP2.1) | Feb 27, 2025 | Mär 28, 2025 | 22 days
-- Systematische Ordnung der Archivalien | Mär 31, 2025 | Jun 30, 2025 | 66 days
-- Milestone Meeting 2 | Jul 01, 2025 | Jul 01, 2025 | 0 days
-- **Phase 3:** Erstellung der Projektdatenbank | Jul 02, 2025 | Dez 01, 2025 | 109 days
-- Sammlung und Digitalisierung der Daten (WP3.1) | Jul 02, 2025 | Okt 01, 2025 | 66 days
-- Entwicklung der Ontologie und Annotation der Daten (WP3.2) | Okt 01, 2025 | Dez 01, 2025 | 44 days
-- **Phase 4:** Erstellung der 3D-Modelle | Dez 01, 2025 | Jul 15, 2026 | 163 days
-- Datenanalyse (WP4.1) | Dez 01, 2025 | Mär 02, 2026 | 66 days
-- Erstellung der Modelle (WP4.2) | Mär 02, 2026 | Jun 01, 2026 | 66 days
-- Qualitätskontrolle (WP4.3) | Jun 01, 2026 | Jul 15, 2026 | 33 days
-- Milestone Meeting 3 | Jul 16, 2026 | Jul 16, 2026 | 0 days
-- **Phase 5:** Entwicklung der Website | Jul 17, 2026 | Sep 30, 2026 | 54 days
-- Design und Konzept (WP5.1) | Jul 17, 2026 | Aug 07, 2026 | 16 days
-- Technische Entwicklung (WP5.2) | Aug 07, 2026 | Sep 04, 2026 | 21 days
-- Content und Management (WP5.3) | Sep 04, 2026 | Sep 14, 2026 | 7 days
-- Milestone Meeting 4 | Sep 15, 2026 | Sep 15, 2026 | 0 days
-- Testen und Qualitätssicherung (WP5.4) | Sep 15, 2026 | Sep 30, 2026 | 12 days
+| Name | Start Date | End Date | Duration |
+|-- | -- | -- | -- |
+| Projektvorbereitung | Okt 01, 2024 | Okt 11, 2024 | 9 days |
+| Phase 1: Analyse und Sichtung des Archivs | Okt 14, 2024 | Feb 25, 2025 | 97 days |
+| Inventarisierung der Dokumente (WP1.1) | Okt 14, 2024 | Dez 05, 2024 | 39 days |
+| Bewertung der Datenformate (WP1.2) | Dez 05, 2024 | Dez 30, 2024 | 18 days |
+| Qualitative Inhaltsanalyse (WP1.3) | Dez 31, 2024 | Feb 25, 2025 | 41 days |
+| Milestone Meeting 1 | Feb 26, 2025 | Feb 26, 2025 | 0 days |
+| Phase 2: Ordnung und Organisation der Archivalien | Feb 27, 2025 | Jun 30, 2025 | 88 days |
+| Entwicklung eines projektspezifischen Schemas (WP2.1) | Feb 27, 2025 | Mär 28, 2025 | 22 days |
+| Systematische Ordnung der Archivalien | Mär 31, 2025 | Jun 30, 2025 | 66 days |
+| Milestone Meeting 2 | Jul 01, 2025 | Jul 01, 2025 | 0 days |
+| Phase 3: Erstellung der Projektdatenbank | Jul 02, 2025 | Dez 01, 2025 | 109 days |
+| Sammlung und Digitalisierung der Daten (WP3.1) | Jul 02, 2025 | Okt 01, 2025 | 66 days |
+| Entwicklung der Ontologie und Annotation der Daten (WP3.2) | Okt 01, 2025 | Dez 01, 2025 | 44 days |
+| Phase 4: Erstellung der 3D-Modelle | Dez 01, 2025 | Jul 15, 2026 | 163 days |
+| Datenanalyse (WP4.1) | Dez 01, 2025 | Mär 02, 2026 | 66 days |
+| Erstellung der Modelle (WP4.2) | Mär 02, 2026 | Jun 01, 2026 | 66 days |
+| Qualitätskontrolle (WP4.3) | Jun 01, 2026 | Jul 15, 2026 | 33 days |
+| Milestone Meeting 3 | Jul 16, 2026 | Jul 16, 2026 | 0 days |
+| Phase 5: Entwicklung der Website | Jul 17, 2026 | Sep 30, 2026 | 54 days |
+| Design und Konzept (WP5.1) | Jul 17, 2026 | Aug 07, 2026 | 16 days |
+| Technische Entwicklung (WP5.2) | Aug 07, 2026 | Sep 04, 2026 | 21 days |
+| Content und Management (WP5.3) | Sep 04, 2026 | Sep 14, 2026 | 7 days |
+| Milestone Meeting 4 | Sep 15, 2026 | Sep 15, 2026 | 0 days |
+| Testen und Qualitätssicherung (WP5.4) | Sep 15, 2026 | Sep 30, 2026 | 12 days |
 
 
 
