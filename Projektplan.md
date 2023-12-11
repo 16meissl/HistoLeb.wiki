@@ -103,7 +103,7 @@ Die Umsetzung des Projekts Historismus (er-)leben lässt sich in sechs Arbeitssc
 
 
 # 3. Ablaufplan
-siehe histoleb_ablauf.png
+siehe [histoleb_ablauf.png](histoleb_ablauf.png)
 ### **Start: Oktober 2024**
 
 ### Phase 0: Projektvorbereitung
