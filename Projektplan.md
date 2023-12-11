@@ -12,7 +12,18 @@ Die Projektziele für "Historismus (er-)leben: becoming/creating/designing a met
 - Erstellung einer umfassenden Datenbank: Aufbau einer digitalen Datenbank, die verschiedene Quellen und Ressourcen zur Wiener Ringstraße systematisiert.
 - Öffentliche Zugänglichkeit und Interaktion: Entwicklung einer interaktiven Website, die es einem breiten Publikum ermöglicht, die Geschichte der Ringstraße zu erkunden und zu erfahren.
 
-## c) Situationsanalyse
+## c) Projektorganisation
+Das Projekt umfasst mehrere Phasen, beginnend mit der Projektvorbereitung, gefolgt von der Analyse und Sichtung des Archivs, der Ordnung und Organisation der Archivalien, der Erstellung einer Projektdatenbank, der Erstellung von 3D-Modellen und schließlich der Entwicklung einer Website. Die Hauptverantwortung liegt bei Dr. Dominik Delic, dem Projektleiter. Er koordiniert das gesamte Projekt und sorgt für die effektive Zusammenarbeit aller Teammitglieder zur Erreichung der Projektziele.
+Weitere Schlüsselrollen sind der Historiker Sebastian Meissl, der für die historische Genauigkeit und Authentizität verantwortlich ist, sowie die Entwickler Leona Münzer und Andreas Atzmüller, die sich um die technische Umsetzung, insbesondere die Erstellung der interaktiven Website und die Implementierung der 3D-Visualisierung, kümmern.
+
+Zur internen Kommunikation werden Tools wie E-Mail, Mobiltelefon, Zoom bzw. Skype für Online-Meetings, sowie Slack o.Ä. verwendet.
+Für die Organisation und Sammlung aller Forschungsinhalte werden zusätzlich Plattformen wie GitHub und GoogleDocs/Slides/Sheets eingesetzt.
+
+Jede Projektphase ist klar strukturiert, mit definierten Arbeitspaketen, Aufgaben und Meilensteinen. Risiko- und Aufwandsabschätzungen für jedes Arbeitspaket helfen bei der Planung und Steuerung des Projektes. Regelmäßige Milestone-Meetings dienen der Überprüfung des Projektfortschritts und der Qualitätssicherung. Diese Treffen sind entscheidend für die Anpassung der Projektstrategie und die Behebung von Problemen.
+
+
+
+## d) Situationsanalyse
 Basierend auf dem Proposal für das Projekt "Historismus (er-)leben: becoming/creating/designing a metropolis"ergibt sich folgende Situationsanalyse:
 
 ### Daten/Texte/Materialien/Geräte:
@@ -36,7 +47,7 @@ Zur Erstellung des 3D-Modells der Ringstraße werden X3D, GRASS GIS und Blender 
 Diese Analyse zeigt die umfangreichen Ressourcen und die interdisziplinäre Zusammenarbeit, die für die Realisierung des Projekts notwendig sind. Sie bietet einen Einblick in die Komplexität der Datenverarbeitung und -visualisierung sowie die Notwendigkeit der Zusammenarbeit zwischen verschiedenen Fachbereichen und Institutionen.
 
 
-## d) Definition der Projektrollen
+## e) Definition der Projektrollen
 ### HistorikerIn (Sebastian Meissl):
 Sebastian Meissl (Praedoc - Stadtplanung und sozialer Wandel in Wien im 19. Jahrhundert ) ist Historiker und arbeitet sowohl am Institut für Geschichte als auch im Wiener Ringstraßen-Archiv der Geisteswissenschaftlichen Fakultät der Universität Wien. Er bringt sein Fachwissen in die historische Forschung ein und ist verantwortlich für die wissenschaftliche Genauigkeit und die historische Authentizität des Projekts.
 
@@ -51,7 +62,7 @@ Dominik Delic (Senior Postdoc - Moderne europäische Stadtentwicklung) ist zuall
 
 
 
-## e) Kontakte & externe Akteure
+## f) Kontakte & externe Akteure
 Kontakte und externe AkteurInnen für das Projekt "Historismus (er-)leben: becoming/creating/designing a metropolis" sind:
 
 ### Akademische Institutionen: 
@@ -70,7 +81,7 @@ Kontakte und externe AkteurInnen für das Projekt "Historismus (er-)leben: becom
    - Österreichische Akademie der Wissenschaften
 
 
-## f) Wissenschaftlicher Mehrwert & Zielgruppen
+## g) Wissenschaftlicher Mehrwert & Zielgruppen
 Der wissenschaftliche Mehrwert des Projekts "Historismus (er-)leben: becoming/creating/designing a metropolis" liegt in der innovativen Kombination von digitalen Technologien und historischer Forschung. Durch die Verwendung von 3D-Visualisierungen werden neue Einblicke in die Entwicklung der Wiener Ringstraße ermöglicht, die traditionelle Forschungsmethoden ergänzen. Die Erstellung einer digitalen Datenbank (Triple Store) ermöglicht die systematische Sammlung und Nachbearbeitung historischer Daten gemäß des FAIR-Data-Prinzips.
 
 Die Zielgruppen des Projekts umfassen Fachleute aus den Bereichen Geschichte, Architektur und Digital Humanities sowie ein breites öffentliches Publikum. Das Projekt zielt darauf ab, historische Inhalte auf eine interaktive und intuitive Weise zu vermitteln, um das kulturelle Erbe der Wiener Ringstraße einem breiteren Publikum zugänglich zu machen.
