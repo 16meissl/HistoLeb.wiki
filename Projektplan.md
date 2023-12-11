@@ -99,7 +99,7 @@ Die Umsetzung des Projekts Historismus (er-)leben lässt sich in sechs Arbeitssc
 
 ## b) Visualisierung der Projektstruktur
 - siehe [histoleb_chron.jpg](histoleb_chron.jpg)
-- siehe [histoleb_structure.jpg](histoleb_structure.jpg) und [histleb_structure.pdf](histleb_structure.pdf)
+- siehe [histoleb_structure.jpg](histoleb_structure.jpg) und [histoleb_structure.pdf](histoleb_structure.pdf)
 
 
 # 3. Ablaufplan
