@@ -49,16 +49,16 @@ Diese Analyse zeigt die umfangreichen Ressourcen und die interdisziplinäre Zusa
 
 
 ## e) Definition der Projektrollen
-### HistorikerIn (Sebastian Meissl):
+### HistorikerIn ([Sebastian Meissl](https://github.com/16meissl)):
 Sebastian Meissl (Praedoc - Stadtplanung und sozialer Wandel in Wien im 19. Jahrhundert ) ist Historiker und arbeitet sowohl am Institut für Geschichte als auch im Wiener Ringstraßen-Archiv der Geisteswissenschaftlichen Fakultät der Universität Wien. Er bringt sein Fachwissen in die historische Forschung ein und ist verantwortlich für die wissenschaftliche Genauigkeit und die historische Authentizität des Projekts.
 
-### EntwicklerIn (Leona Münzer):
+### EntwicklerIn ([Leona Münzer](https://github.com/leonaelisabeth)):
 Leona Münzer (Postdoc - Innovative Technologien in der Bildung) arbeitet als Entwicklerin an der Technischen Universität Wien. Sie ist verantwortlich für die technologische Umsetzung des Projekts, insbesondere für die Erstellung der interaktiven Website und die Implementierung der 3D-Visualisierung. Zudem ist sie die erste von zwei DidaktikerInnen in diesem Team.
 
 ### EntwicklerIn (Andreas Atzmüller):
 Andreas Atzmüller (Postdoc - Benutzererfahrung und Zugänglichkeit in Webtechnologien) ist ein erfahrener Entwickler und lehrt an der Fakultät für Informatik an der Technischen Universität Graz. Gemeinsam mit Leona Münzer sorgt er dafür, dass die Website benutzerfreundlich und technisch einwandfrei ist, um die Projektziele zu erreichen.
 
-### ProjektleiterIn (Dominik Delic):
+### ProjektleiterIn ([Dominik Delic](https://github.com/delic123)):
 Dominik Delic (Senior Postdoc - Moderne europäische Stadtentwicklung) ist zuallererst gebürtiger Grazer, Projektleiter, Professor für Architekturgeschichte und europäische Geschichte der Moderne und lehrt an der Geisteswissenschaftlichen Universität in Hamburg. Er ist, neben Leona Münzer, der zweite Didaktiker im Team, koordiniert das gesamte Projekt, ist verantwortlich für die Leitung der interdisziplinären Teams und sorgt dafür, dass alle Teammitglieder effektiv zusammenarbeiten und die Projektziele erreichen.
 
 
