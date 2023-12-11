@@ -55,7 +55,7 @@ Sebastian Meissl (Praedoc - Stadtplanung und sozialer Wandel in Wien im 19. Jahr
 ### EntwicklerIn ([Leona Münzer](https://github.com/leonaelisabeth)):
 Leona Münzer (Postdoc - Innovative Technologien in der Bildung) arbeitet als Entwicklerin an der Technischen Universität Wien. Sie ist verantwortlich für die technologische Umsetzung des Projekts, insbesondere für die Erstellung der interaktiven Website und die Implementierung der 3D-Visualisierung. Zudem ist sie die erste von zwei DidaktikerInnen in diesem Team.
 
-### EntwicklerIn (Andreas Atzmüller):
+### EntwicklerIn ([Andreas Atzmüller](https://github.com/andatzmueller)):
 Andreas Atzmüller (Postdoc - Benutzererfahrung und Zugänglichkeit in Webtechnologien) ist ein erfahrener Entwickler und lehrt an der Fakultät für Informatik an der Technischen Universität Graz. Gemeinsam mit Leona Münzer sorgt er dafür, dass die Website benutzerfreundlich und technisch einwandfrei ist, um die Projektziele zu erreichen.
 
 ### ProjektleiterIn ([Dominik Delic](https://github.com/delic123)):
