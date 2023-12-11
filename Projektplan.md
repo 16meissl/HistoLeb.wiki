@@ -67,10 +67,10 @@ Dominik Delic (Senior Postdoc - Moderne europäische Stadtentwicklung) ist zuall
 Kontakte und externe AkteurInnen für das Projekt "Historismus (er-)leben: becoming/creating/designing a metropolis" sind:
 
 ### Akademische Institutionen: 
-   - Institut für Geschichte (Geisteswissenschaftliche Fakultät der Universität Wien)
-   - Technische Universität Wien
-   - Fakultät für Informatik (Technische Universität Graz)
-   - Geisteswissenschaftliche Universität Hamburg
+   - [Institut für Geschichte (Geisteswissenschaftliche Fakultät der Universität Wien)](https://ifg.univie.ac.at)
+   - [Technische Universität Wien](https://www.tuwien.at)
+   - [Fakultät für Informatik (Technische Universität Graz)](https://www.tugraz.at/institute/iti/home/)
+   - [Geisteswissenschaftliche Universität Hamburg](https://www.gw.uni-hamburg.de)
 
 ### Kulturelle und historische Institutionen: 
    - [Wiener Ringstraßen-Archiv](https://bibliothek.univie.ac.at/sammlungen/wiener_ringstrassenarchiv.html)
