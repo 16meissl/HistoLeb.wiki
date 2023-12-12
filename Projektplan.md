@@ -119,12 +119,12 @@ Visualisierung des Ablaufplans siehe [histoleb_ablauf.png](histoleb_ablauf.png)
 ### **Start: Oktober 2024**
 
 ### Phase 0: Projektvorbereitung
-Diese Phase umfasst erste Vorbereitungen, einschließlich einer Einführungsveranstaltung und der Entwicklung der Projektstruktur. Dafür wird 1 Woche eingeplant.
+Diese Phase umfasst erste Vorbereitungen, einschließlich einer geplanten Einführungsveranstaltung. Dafür werden 4 Tage eingeplant.
 
 ### Phase 1: Analyse und Sichtung des Archivs
 Die Analyse und Katalogisierung des Archivmaterials ist sehr umfangreich und erfordert akribische Arbeit. Diese Phase kann etwa 3 bis 4 Monate in Anspruch nehmen.
-- Arbeitspaket 1.1: Inventarisierung der Dokumente - Diese Aufgabe umfasst die Erstellung eines Inventars aller im Archiv vorhandenen Dokumente. Je nach Umfang der Dokumente kann dies recht zeitaufwendig sein. Eine geschätzte Dauer für dieses Arbeitspaket könnte 1 bis 1,5 Monate betragen.
-- Arbeitspaket 1.2.: Bewertung der Datenformate - Hier geht es um die Bewertung der Formate der Archivdaten, eine technische Aufgabe, die aber wahrscheinlich weniger zeitaufwändig ist als der Inventarisierungsprozess. Dies könnte etwa 2 bis 3 Wochen in Anspruch nehmen.
+- Arbeitspaket 1.1: Inventarisierung der Dokumente - Diese Aufgabe umfasst die Erstellung eines Inventars aller im Archiv vorhandenen Dokumente. Je nach Umfang der Dokumente kann dies recht zeitaufwendig sein. Eine geschätzte Dauer für dieses Arbeitspaket beträgt etwa 2 Monate.
+- Arbeitspaket 1.2.: Bewertung der Datenformate - Hier geht es um die Bewertung der Formate der Archivdaten, eine technische Aufgabe, die aber wahrscheinlich weniger zeitaufwändig ist als der Inventarisierungsprozess. Dies könnte etwa 3 Wochen in Anspruch nehmen.
 - Arbeitspaket 1.3.: Qualitative Inhaltsanalyse - Die Durchführung einer qualitativen Inhaltsanalyse der Dokumente ist eine detaillierte und akribische Aufgabe. Je nach Umfang und Komplexität des Inhalts kann dies einen erheblichen Zeitaufwand bedeuten. Eine Schätzung hierfür könnte etwa 1,5 bis 2 Monate betragen.
 
 - MILESTONE-MEETING nach Analyse und Interpretation der Archivdaten und der Daten aus Vorgängerprojekten
@@ -133,23 +133,23 @@ Die Analyse und Katalogisierung des Archivmaterials ist sehr umfangreich und erf
 Die Ordnung der Archivalien nach einem projektspezifischen Schema kann komplex und zeitaufwändig sein und etwa 3 bis 4 Monate in Anspruch nehmen.
 
 - Arbeitspaket 2.1: Entwicklung eines projektspezifischen Schemas zur Klassifizierung der Archivalien - Hier geht es um die Entwicklung eines projektspezifischen Klassifikationsschemas für die Archivalien. Diese Aufgabe umfasst die Festlegung von Klassifizierungskriterien und die Ausarbeitung der Klassifizierungsstruktur. Der geschätzte Zeitaufwand für dieses Paket ist 1 Monat.
-- Arbeitspaket 2.2: Systematische Ordnung der Archivalien - Dieses Paket konzentriert sich auf die systematische Ordnung der Archivalien nach dem festgelegten Klassifikationsschema. Es geht um die Ordnung, Kategorisierung, Bewertung und Optimierung der Zugänglichkeit des Archivs. Der Aufwand für dieses Paket könnte etwa 3 Monate in Anspruch nehmen. Hierbei handelt es sich um Schätzungen; die tatsächliche Dauer kann je nach Komplexität und Umfang des Archivguts variieren.
+- Arbeitspaket 2.2: Systematische Ordnung der Archivalien - Dieses Paket konzentriert sich auf die systematische Ordnung der Archivalien nach dem festgelegten Klassifikationsschema. Es geht um die Ordnung, Kategorisierung, Bewertung und Optimierung der Zugänglichkeit des Archivs. Der Aufwand für dieses Paket könnte etwa 2 bis 3 Monate in Anspruch nehmen. Hierbei handelt es sich um Schätzungen; die tatsächliche Dauer kann je nach Komplexität und Umfang des Archivguts variieren.
 - MILESTONE-MEETING nach Analyse und strukturierter Ordnung der Archivalien
 
 ### Phase 3: Erstellung der Projektdatenbank
-Der Aufbau einer umfassenden Projektdatenbank umfasst technische Aufgaben wie Datenerfassung, Digitalisierung und Ontologieentwicklung. Diese Phase kann etwa 4 bis 6 Monate dauern.
+Der Aufbau einer umfassenden Projektdatenbank umfasst technische Aufgaben wie Datenerfassung, Digitalisierung und Ontologieentwicklung. Diese Phase kann etwa 3 Monate dauern.
 
-- Arbeitspaket 3.1: Sammlung und Digitalisierung der Daten - Hier geht es um die Erfassung und Digitalisierung von Daten aus den Archivalien. Dieser Prozess, der das Scannen, die OCR (optische Zeichenerkennung) und eine erste Datenbereinigung umfasst, ist aufgrund seiner technischen Natur eine zeitaufwändige Aufgabe.
+- Arbeitspaket 3.1: Sammlung und Digitalisierung der Daten - Hier geht es um die Erfassung und Digitalisierung von Daten aus den Archivalien. Dieser Prozess, der das Scannen, die OCR (optische Zeichenerkennung) und eine erste Datenbereinigung umfasst, ist aufgrund seiner technischen Natur eine zeitaufwändige Aufgabe und könnte etwa 3 Monate in Anspruch nehmen.
 
-- Arbeitspaket 3.2: Entwicklung der Ontologie und Annotation der Daten - Dieses Paket konzentriert sich auf die Entwicklung einer Ontologie für das Projekt und die Annotation der digitalisierten Daten. Es beinhaltet die Definition von Beziehungen innerhalb der Daten und erfordert ein tiefes Verständnis sowohl des Themas als auch der Datenstrukturierung.
-Angesichts der technischen Komplexität und des Arbeitsvolumens könnte das Arbeitspaket 3.1 etwa 3 bis 4 Monate in Anspruch nehmen, während das Arbeitspaket 3.2, das detaillierte und sorgfältige Arbeit erfordert, etwa 2 bis 3 Monate in Anspruch nehmen könnte. Diese Schätzungen beruhen auf der Annahme einer sequentiellen Abfolge der Aufgaben und können je nach Teamgröße, Fachwissen und Zustand des Archivmaterials variieren.
+- Arbeitspaket 3.2: Entwicklung der Ontologie und Annotation der Daten - Dieses Paket konzentriert sich auf die Entwicklung einer Ontologie für das Projekt und die Annotation der digitalisierten Daten. Es beinhaltet die Definition von Beziehungen innerhalb der Daten und erfordert ein tiefes Verständnis sowohl des Themas als auch der Datenstrukturierung. Dieser Prozess könnte etwa 3 Monate dauern.
+
 - MILESTONE-MEETING nach Entwicklung und Auswertung der Datenbank
 
 ### Phase 4: Erstellung der 3D-Modelle
 Die Erstellung von 3D-Modellen auf der Grundlage der organisierten Daten ist eine hochtechnische und kreative Aufgabe. Diese Phase kann sich über 5 bis 6 Monate erstrecken.
-- Arbeitspaket 4.1: Datenanalyse - Dazu gehören die Ermittlung relevanter historischer Daten, die Analyse architektonischer Merkmale und städtebaulicher Veränderungen sowie die Vorbereitung der Daten für die Modellierung. Angesichts des Umfangs dieser Aufgaben könnte dieses Paket etwa 3 bis 4 Monate in Anspruch nehmen.
-- Arbeitspaket 4.2: Erstellung der Modelle - Dies beinhaltet die Konzeption, detaillierte Modellierung und Integration von interaktiven Elementen in die 3D-Modelle der Wiener Ringstraße. Aufgrund des technischen und detaillierten Charakters der 3D-Modellierung könnte dieses Paket etwa 4 bis 5 Monate in Anspruch nehmen.
-- Arbeitspaket 4.3: Qualitätskontrolle - Dieses letzte Paket konzentriert sich auf die Überprüfung, Anpassung und Fertigstellung der 3D-Modelle. Die Qualitätskontrolle stellt sicher, dass die Modelle hohen Standards entsprechen, was etwa 2 bis 3 Monate in Anspruch nehmen kann.
+- Arbeitspaket 4.1: Datenanalyse - Dazu gehören die Ermittlung relevanter historischer Daten, die Analyse architektonischer Merkmale und städtebaulicher Veränderungen sowie die Vorbereitung der Daten für die Modellierung. Angesichts des Umfangs dieser Aufgaben könnte dieses Paket etwa 2 Monate in Anspruch nehmen.
+- Arbeitspaket 4.2: Erstellung der Modelle - Dies beinhaltet die Konzeption, detaillierte Modellierung und Integration von interaktiven Elementen in die 3D-Modelle der Wiener Ringstraße. Aufgrund des technischen und detaillierten Charakters der 3D-Modellierung könnte dieses Paket etwa 3 Monate in Anspruch nehmen.
+- Arbeitspaket 4.3: Qualitätskontrolle - Dieses letzte Paket konzentriert sich auf die Überprüfung, Anpassung und Fertigstellung der 3D-Modelle. Die Qualitätskontrolle stellt sicher, dass die Modelle hohen Standards entsprechen, was etwa 1 Monat in Anspruch nehmen kann.
 Diese Zeitspanne ist ein Näherungswert und kann aufgrund von Faktoren wie der Komplexität der historischen Daten, der technischen Möglichkeiten und der Erfahrung des Teams variieren.
 - MILESTONE-MEETING nach Erstellung der 3D-Modelle
 
@@ -160,37 +160,39 @@ Arbeitspaket 5.1: Design und Konzept - Dies umfasst die Planung und Gestaltung d
 - Arbeitspaket 5.3: Content und Management - Hier geht es um die Erstellung von Text- und Medieninhalten und die Einbindung von Forschungsergebnissen. Diese Phase ist entscheidend für die Bereitstellung relevanter und ansprechender Inhalte, um das Interesse der Nutzer zu wecken und zu erhalten.
 - MILESTONE-MEETING nach Erstellung der Website
 - Arbeitspaket 5.4: Testen und Qualitätssicherung - Umfasst Tests der Website-Funktionalität, abschließende Anpassungen und Fehlerkorrekturen, um technische Exzellenz und ein positives Nutzererlebnis zu gewährleisten, wobei der Schwerpunkt auf der Barrierefreiheit liegt.
-Die Dauer dieser Pakete würde variieren, wobei die technische Entwicklung und die Erstellung der Inhalte wahrscheinlich die meiste Zeit in Anspruch nehmen. Die Gesamtdauer für Phase 5 könnte etwa 2,5 Monate betragen, abhängig von der Komplexität der Aufgaben und der Effizienz des Teams.
+Die Dauer dieser Pakete würde variieren, wobei die technische Entwicklung und die Erstellung der Inhalte wahrscheinlich die meiste Zeit in Anspruch nehmen. Die Gesamtdauer für Phase 5 könnte etwa 4 bis 5 Monate betragen, abhängig von der Komplexität der Aufgaben und der Effizienz des Teams.
 - MILESTONE-MEETING: Projektabschluss 
 ### **Ende: September 2026**
 
 ## Ablaufplan - Tabelle
 | Name | Start Date | End Date | Duration |
 |-- | -- | -- | -- |
-| Projektvorbereitung | Okt 01, 2024 | Okt 11, 2024 | 9 days |
-| Phase 1: Analyse und Sichtung des Archivs | Okt 14, 2024 | Feb 25, 2025 | 97 days |
-| Inventarisierung der Dokumente (WP1.1) | Okt 14, 2024 | Dez 05, 2024 | 39 days |
-| Bewertung der Datenformate (WP1.2) | Dez 05, 2024 | Dez 30, 2024 | 18 days |
-| Qualitative Inhaltsanalyse (WP1.3) | Dez 31, 2024 | Feb 25, 2025 | 41 days |
-| Milestone Meeting 1 | Feb 26, 2025 | Feb 26, 2025 | 0 days |
-| Phase 2: Ordnung und Organisation der Archivalien | Feb 27, 2025 | Jun 30, 2025 | 88 days |
-| Entwicklung eines projektspezifischen Schemas (WP2.1) | Feb 27, 2025 | Mär 28, 2025 | 22 days |
-| Systematische Ordnung der Archivalien | Mär 31, 2025 | Jun 30, 2025 | 66 days |
+| Projektvorbereitung | Okt 01, 2024 | Okt 04, 2024 | 4 days |
+| Phase 1: Analyse und Sichtung des Archivs | Okt 07, 2024 | Mär 14, 2025 | 115 days |
+| Inventarisierung der Dokumente (WP1.1) | Okt 07, 2024 | Jän 06, 2024 | 66 days |
+| Bewertung der Datenformate (WP1.2) | Dez 05, 2024 | Jän 06, 2024 | 23 days |
+| Qualitative Inhaltsanalyse (WP1.3) | Jän 07, 2024 | Mär 14, 2025 | 49 days |
+| Milestone Meeting 1 | Mär 17, 2025 | Mär 17, 2025 | 0 days |
+| Phase 2: Ordnung und Organisation der Archivalien | Jän 07, 2025 | Jun 30, 2025 | 125 days |
+| Entwicklung eines projektspezifischen Schemas (WP2.1) | Jän 07, 2025 | Mär 14, 2025 | 49 days |
+| Systematische Ordnung der Archivalien | Mär 17, 2025 | Jun 30, 2025 | 76 days |
 | Milestone Meeting 2 | Jul 01, 2025 | Jul 01, 2025 | 0 days |
-| Phase 3: Erstellung der Projektdatenbank | Jul 02, 2025 | Dez 01, 2025 | 109 days |
-| Sammlung und Digitalisierung der Daten (WP3.1) | Jul 02, 2025 | Okt 01, 2025 | 66 days |
-| Entwicklung der Ontologie und Annotation der Daten (WP3.2) | Okt 01, 2025 | Dez 01, 2025 | 44 days |
-| Phase 4: Erstellung der 3D-Modelle | Dez 01, 2025 | Jul 15, 2026 | 163 days |
-| Datenanalyse (WP4.1) | Dez 01, 2025 | Mär 02, 2026 | 66 days |
-| Erstellung der Modelle (WP4.2) | Mär 02, 2026 | Jun 01, 2026 | 66 days |
-| Qualitätskontrolle (WP4.3) | Jun 01, 2026 | Jul 15, 2026 | 33 days |
-| Milestone Meeting 3 | Jul 16, 2026 | Jul 16, 2026 | 0 days |
-| Phase 5: Entwicklung der Website | Jul 17, 2026 | Sep 30, 2026 | 54 days |
-| Design und Konzept (WP5.1) | Jul 17, 2026 | Aug 07, 2026 | 16 days |
-| Technische Entwicklung (WP5.2) | Aug 07, 2026 | Sep 04, 2026 | 21 days |
-| Content und Management (WP5.3) | Sep 04, 2026 | Sep 14, 2026 | 7 days |
-| Milestone Meeting 4 | Sep 15, 2026 | Sep 15, 2026 | 0 days |
-| Testen und Qualitätssicherung (WP5.4) | Sep 15, 2026 | Sep 30, 2026 | 12 days |
+| Phase 3: Erstellung der Projektdatenbank | Jul 02, 2025 | Nov 03, 2025 | 89 days |
+| Sammlung und Digitalisierung der Daten (WP3.1) | Jul 02, 2025 | Nov 03, 2025 | 89 days |
+| Entwicklung der Ontologie und Annotation der Daten (WP3.2) | Jul 02, 2025 | Nov 03, 2025 | 89 days |
+| Milestone Meeting 3 | Nov 03, 2025 | Nov 03, 2025 | 0 days |
+| Phase 4: Erstellung der 3D-Modelle | Nov 03, 2025 | Jun 11, 2026 | 159 days |
+| Datenanalyse (WP4.1) | Nov 03, 2025 | Jän 23, 2026 | 60 days |
+| Erstellung der Modelle (WP4.2) | Jän 23, 2026 | Jun 11, 2026 | 100 days |
+| Qualitätskontrolle (WP4.3) | Mai 01, 2026 | Jun 11, 2026 | 30 days |
+| Milestone Meeting 4 | Jun 15, 2026 | Jun 15, 2026 | 0 days |
+| Phase 5: Entwicklung der Website | Mär 30, 2026 | Sep 30, 2026 | 133 days |
+| Design und Konzept (WP5.1) | Mär 30, 2026 | Jun 11, 2026 | 54 days |
+| Technische Entwicklung (WP5.2) | Jun 11, 2026 | Sep 02, 2026 | 60 days |
+| Content und Management (WP5.3) | Jul 02, 2026 | Sep 02, 2026 | 45 days |
+| Milestone Meeting 5 | Sep 02, 2026 | Sep 02, 2026 | 0 days |
+| Testen und Qualitätssicherung (WP5.4) | Sep 01, 2026 | Sep 30, 2026 | 22 days |
+| Milestone Meeting 6 | Sep 30, 2026 | Sep 30, 2026 | 0 days |
 
 
 
